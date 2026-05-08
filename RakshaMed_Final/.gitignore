@@ -1,0 +1,11 @@
+# Ignore node_modules
+node_modules/
+
+# Ignore local system files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Ignore environment variables
+.env
+.env.local
